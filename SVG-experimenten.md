@@ -15,4 +15,4 @@ En ook een hartje:
 Als laatste opdracht moesten we een ingewikkeldere SVG aanpassen:  
 ![svg voorbeeld](https://github.com/MaylinnK/Frontend-Data/blob/main/afbeeldingen/svg.PNG?raw=true)
 
-Deze SVG was helemaal zwart, ik heb hem ingekleur met `nth-of-type(2n+1)` en `nth-of-type(2n)`. De rode kleur komt van een hover op alle path's die de kleur naar rood verandert. Helaas kon ik hier geen .gif van maken i.v.m. een crashende convert website.
+Deze SVG was helemaal zwart, ik heb hem ingekleur met `nth-of-type(2n+1)` en `nth-of-type(2n)`. De rode kleur komt van een hover op alle path's die de kleur naar rood verandert. Helaas kon ik hier geen .gif van maken i.v.m. een crashende conversion website.
