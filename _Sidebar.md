@@ -1,10 +1,8 @@
 ## :grapes: [Home](https://github.com/MaylinnK/Frontend-Data/wiki)
 
-## :grapes: Functional programming
-* [Recap](https://github.com/MaylinnK/Frontend-Data/wiki/Recap)
-* [Peer review](https://github.com/MaylinnK/Frontend-Data/wiki/Peer-review)
-* [Doel](https://github.com/MaylinnK/Frontend-Data/wiki/Doel)
-* [Bronnen](https://github.com/MaylinnK/Frontend-Data/wiki/Bronnen)
+## :grapes: Tutorials
+* [SVG experimenten](https://github.com/MaylinnK/Frontend-Data/wiki/SVG-experimenten)
+* [D3 tutorial](https://github.com/MaylinnK/Frontend-Data/wiki/D3-tutorial)
 
 ## :grapes: Logboek
 * [Week 1](https://github.com/MaylinnK/Frontend-Data/wiki/Week-1)
