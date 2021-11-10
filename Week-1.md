@@ -1,0 +1,3 @@
+# Dag 1
+De eerste dag had ik verwacht aan de slag te gaan met D3, maar we zijn begonnen met uitleg over SVG's. Waar SVG's nuttig voor zijn en hoe je ze gebruikt. Ik heb hier al vaker mee gewerkt tijdens stage en tijdens mijn werk, zowel kleuren veranderen als lijnen weghalen in CSS, dus ik heb niet veel nieuws geleerd vandaag. Ik heb een beetje geëxperimenteerd met zelfgemaakte SVG's, maar ik heb dit niet afgekregen. (vroeg naar huis gegaan i.v.m. omstandigheden)  
+[Resultaat](https://github.com/MaylinnK/Frontend-Data/wiki/SVG-experimenten)
