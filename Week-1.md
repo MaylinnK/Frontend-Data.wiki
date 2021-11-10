@@ -11,8 +11,8 @@ Ik heb thuis nog even gewerkt aan het design van de visualisatie, aangezien ik i
 <img src="https://github.com/MaylinnK/Frontend-Data/blob/main/afbeeldingen/pokedex.png" width="200px">
 
 # Dag 3 (10 november)
-Vandaag heb ik de documentatie verder uitgewerkt en het logboek bijgewerkt. Daarnaast heb ik een start gemaakt met de code voor de BerryDex van [deze website](http://bl.ocks.org/nbremer/21746a9668ffdf6d8242). De code is geschreven met object oriented programming, dus ik moet het allemaal omzetten in losse functies. Dit gaat nogal moeizaam omdat ik nog niet goed snap wat elke regel doet.  
-Ik heb de eerste drie functies overgenomen van de D3 tutorial met de bar chart, om de data op te halen uit de URL's. Tot nu toe heb ik dit om kunnen zetten in functies.
+Vandaag heb ik de documentatie verder uitgewerkt en het logboek bijgewerkt. Daarnaast heb ik een start gemaakt met de code voor de BerryDex van [deze website](http://bl.ocks.org/nbremer/21746a9668ffdf6d8242). Met deze code wil ik een spider graph/radar graph maken die de smaken van de berries aangeeft. De code is geschreven met object oriented programming, dus ik moet het allemaal omzetten in losse functies. Dit gaat nogal moeizaam omdat ik nog niet goed snap wat elke regel doet.  
+Ik heb de eerste drie functies overgenomen uit de D3 opdracht met de bar chart, om de data op te halen uit de URL's. Tot nu toe heb ik deze code van de website om kunnen zetten in functies.
 ~~~js
 var margin = {top: 100, right: 100, bottom: 100, left: 100},
 	width = Math.min(700, window.innerWidth - 10) - margin.left - margin.right,
