@@ -62,3 +62,9 @@ function drawChart(width, height, margin, data, color, radarChartOptions) {
 ~~~
 
 De originele code is geschreven in twee verschillende .js bestanden, wat het nogal verwarrend maakt om over te nemen in één bestand.
+
+# Dag 4 (11 november)
+Vandaag ben ik verder gegaan met het omzetten van code in functies. Ik ben echter vastgelopen, omdat ik ten eerste de code niet begrijp, en ten tweede omdat de code in D3 V3 is geschreven en dit werkt dus niet in V7. Ik had daarom besloten om eerst de code te laten werken in V7 en dan pas alles om te zetten naar functies. Dit ging echter ook niet helemaal lekker, dus heeft Robert mij aangeraden om verder te zoeken naar code voor een nieuwere radar chart.  
+Deze chart heb ik nu gevonden, bij deze chart stond een link naar een 'nieuwere' radar chart, maar dat was weer de V3 chart. 
+
+De V4 chart werkt in V7 nadat ik de data request heb aangepast met een promise in plaats van een async functie. Ik ben nu bezig met het inladen van mijn data in deze chart, hier ga ik morgen mee verder. Als ik hiermee klaar ben, dan ga ik de code in kleinere functies opdelen.
