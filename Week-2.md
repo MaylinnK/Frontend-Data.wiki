@@ -29,7 +29,9 @@ Verder heb ik geprobeerd de datapunten in de chart te zetten, maar hierbij liep 
 ~~~
 Deze forEach loop haalt de potency van elke smaak op en <del>gebruikt magie</del> rekent deze om naar coordinaten om een punt op de chart te zetten. Maar om redenen die voor mij onduidelijk zijn, wordt de hele `push()` genegeerd en skipt hij meteen naar de `dataValues.push(dataValues[0])`.  
 Ik heb meerdere oplossingen geprobeerd, ik heb exact de originele code overgenomen, maar hij bleef de `push()` overslaan. Omdat ik hier niet uit kon komen ben ik maar verder gegaan met het design van de pagina.  
-![design](https://github.com/MaylinnK/Frontend-Data/blob/main/afbeeldingen/design1.PNG?raw=true)
+
+<img src="https://github.com/MaylinnK/Frontend-Data/blob/main/afbeeldingen/design.gif?raw=true" width="700px" >
+
 De knoppen links zijn ingeladen met JavaScript. Ik wil de achtergrond ook als svg inladen zodat ik ze een andere kleur kan geven met hover of als ze geselecteerd zijn, maar dit is nog niet gelukt. Dit is de code die ik heb gebruik voor het inladen van de knoppen.
 ~~~js
 // Voegt een label en button toe voor elke berry berry
