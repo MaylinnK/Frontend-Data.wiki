@@ -68,3 +68,6 @@ Vandaag ben ik verder gegaan met het omzetten van code in functies. Ik ben echte
 Deze chart heb ik nu gevonden, bij deze chart stond een link naar een 'nieuwere' radar chart, maar dat was weer de V3 chart. 
 
 De V4 chart werkt in V7 nadat ik de data request heb aangepast met een promise in plaats van een async functie. Ik ben nu bezig met het inladen van mijn data in deze chart, hier ga ik morgen mee verder. Als ik hiermee klaar ben, dan ga ik de code in kleinere functies opdelen.
+
+# Dag 5 (12 november)
+Ik heb vandaag geen werk kunnen doen.
