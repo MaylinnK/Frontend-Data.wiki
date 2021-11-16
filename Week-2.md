@@ -1,0 +1,94 @@
+# Dag 6 (16 november)
+Ik ben vandaag verder gegaan met mijn data in de radar chart zetten. Om te beginnen met de labels veranderen naar de vijf smaken uit de dataset.  
+Ik wilde dit dynamisch ophalen uit de dataset, maar dit lukte niet en ik kwam tot de conclusie dat het makkelijker en korter zou zijn om gewoon met `["spicy", "dry", "sweet", "bitter", "sour"]` de labels statisch mee te geven. Deze labels worden namelijk niet aangepast, dus dit is de betere optie.
+
+Verder heb ik geprobeerd de datapunten in de chart te zetten, maar hierbij liep ik vast. 
+~~~js
+    const berry = 1; // document.querySelector('radio').value;
+    dataValues = [];
+    d[berry].flavors.forEach(function (y, x) {
+      g.selectAll(".nodes");
+      console.log("Hey").data(y, (j, i) => {
+        console.log("hey");
+        dataValues.push([
+          (cfg.w / 2) *
+            (1 -
+              (parseFloat(Math.max(j.potency, 0)) / cfg.maxValue) *
+                cfg.factor *
+                Math.sin((i * cfg.radians) / total)),
+          (cfg.h / 2) *
+            (1 -
+              (parseFloat(Math.max(j.potency, 0)) / cfg.maxValue) *
+                cfg.factor *
+                Math.cos((i * cfg.radians) / total)),
+        ]);
+      });
+      dataValues.push(dataValues[0]);
+      // console.log(dataValues);
+    });
+~~~
+Deze forEach loop haalt de potency van elke smaak op en <del>gebruikt magie</del> rekent deze om naar coordinaten om een punt op de chart te zetten. Maar om redenen die voor mij onduidelijk zijn, wordt de hele `push()` genegeerd en skipt hij meteen naar de `dataValues.push(dataValues[0])`.  
+Ik heb meerdere oplossingen geprobeerd, ik heb exact de originele code overgenomen, maar hij bleef de `push()` overslaan. Omdat ik hier niet uit kon komen ben ik maar verder gegaan met het design van de pagina.  
+![design](https://github.com/MaylinnK/Frontend-Data/blob/main/afbeeldingen/design1.PNG?raw=true)
+De knoppen links zijn ingeladen met JavaScript. Ik wil de achtergrond ook als svg inladen zodat ik ze een andere kleur kan geven met hover of als ze geselecteerd zijn, maar dit is nog niet gelukt. Dit is de code die ik heb gebruik voor het inladen van de knoppen.
+~~~js
+// Voegt een label en button toe voor elke berry berry
+function addButton(data) {
+  data.map((berry) => {
+    const radioButton = document.createElement("input");
+    radioButton.type = "radio";
+    radioButton.name = "berry";
+    radioButton.id = berry.id - 1;
+    radioButton.value = berry.name;
+
+    const label = document.createElement("label");
+    label.htmlFor = berry.id - 1;
+
+    const description = document.createTextNode(berry.name);
+    label.appendChild(description);
+
+    const img = document.createElement("img");
+    img.src = "./afbeeldingen/" + berry.name + ".png";
+
+    const svg = document.createElement("svg");
+
+
+    const parent = document.querySelector("nav");
+    parent.appendChild(radioButton);
+    parent.appendChild(label);
+    label.appendChild(img);
+  });
+  // document.querySelectorAll('radio').addEventListener("click", RadarChart);
+}
+~~~  
+De eventlistener aan het einde werkt nog niet, deze ga ik gebruiken om de grafiek data te updaten als er een berry wordt aangeklikt, dus hiervoor moet de grafiek eerst werken.
+
+# Dag 7 (16 november)
+Vandaag ben ik naar school gegaan met het plan om vragen te stellen, maar ik had even gemist dat er geen docenten op school zouden zijn. Wel is er gezegd dat we een peer review moeten doen, dus die heb ik gedaan met Txai en Jordy. Ik heb niet veel feedback gehad op mijn code, maar wel hulp met debuggen. Jordy zei dat het probleem met de `push()` waarschijnlijk ligt aan de data die wordt meegegeven. Ik heb dit nagecheckt en de originele code geeft een array met nummers mee, terwijl mijn code 5 aparte objecten meegeeft met nummers. Ik heb deze nummers in een array gepushed om te checken of dit het op zou lossen en dit werkte inderdaad. 
+
+~~~js
+const berry = 1; // document.querySelector('radio').value;
+    dataValues = [];
+
+    potencyData = []
+    potencyData.push(d[berry].flavors)
+    potencyData.forEach(function (y, x) {
+      g.selectAll(".nodes")
+      .data(y, (j, i) => {
+        dataValues.push([
+          (cfg.w / 2) *
+            (1 -
+              (parseFloat(Math.max(j.potency, 0)) / cfg.maxValue) *
+                cfg.factor *
+                Math.sin((i * cfg.radians) / total)),
+          (cfg.h / 2) *
+            (1 -
+              (parseFloat(Math.max(j.potency, 0)) / cfg.maxValue) *
+                cfg.factor *
+                Math.cos((i * cfg.radians) / total)),
+        ]);
+      });
+    });
+~~~
+
+De berekening geeft nu 5 coordinaten in een array. Ik heb nu wel een klein doemgevoel, omdat deze berekening is bedoelt voor een radar chart met 6 hoeken. De berekening neemt wel de `total` (axis labels) en `maxValue` mee, dus ik denk wel dat het moet werken.
