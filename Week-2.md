@@ -1,4 +1,4 @@
-# Dag 6 (16 november)
+# Dag 6 (15 november)
 Ik ben vandaag verder gegaan met mijn data in de radar chart zetten. Om te beginnen met de labels veranderen naar de vijf smaken uit de dataset.  
 Ik wilde dit dynamisch ophalen uit de dataset, maar dit lukte niet en ik kwam tot de conclusie dat het makkelijker en korter zou zijn om gewoon met `["spicy", "dry", "sweet", "bitter", "sour"]` de labels statisch mee te geven. Deze labels worden namelijk niet aangepast, dus dit is de betere optie.
 
@@ -97,3 +97,6 @@ const berry = 1; // document.querySelector('radio').value;
 De berekening geeft nu 5 coordinaten in een array. Ik heb nu wel een klein doemgevoel, omdat deze berekening is bedoelt voor een radar chart met 6 hoeken. De berekening neemt wel de `total` (axis labels) en `maxValue` mee, dus ik denk wel dat het moet werken.   
 Dit was zo'n beetje alle feedback op mijn code, aangezien ik de chart nog niet aan de praat eb gekregen en alles nog in functies moet zetten. Wel heb ik wat voorbeelden gezien van Jordy over hoe ik mijn wiki layout kan maken.  
 Hij raadde mij en Txai aan om op de wiki door de code te lopen en stap voor stap uit te leggen wat er gebeurt, vooral de punten die we moeilijk uit kunnen leggen.
+
+# Dag 8 (17 november)
+Ik heb vandaag de data in de chart kunnen verwerken. De data is nog niet dynamisch, maar dit is een kwestie van de link leggen tussen de radiobuttons en de code voor de grafiek. Verder ben ik begonnen aan de code omzetten in functies.. ik weet echter niet meer zeker of dit nog wel moet of niet, want dit is wel enorm veel werk en een goede manier om alles weer stuk te maken. 
