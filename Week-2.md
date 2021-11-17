@@ -100,3 +100,9 @@ Hij raadde mij en Txai aan om op de wiki door de code te lopen en stap voor stap
 
 # Dag 8 (17 november)
 Ik heb vandaag de data in de chart kunnen verwerken. De data is nog niet dynamisch, maar dit is een kwestie van de link leggen tussen de radiobuttons en de code voor de grafiek. Verder ben ik begonnen aan de code omzetten in functies.. ik weet echter niet meer zeker of dit nog wel moet of niet, want dit is wel enorm veel werk en een goede manier om alles weer stuk te maken. 
+
+**Update:**
+Thuis heb ik verder gewerkt aan de grafiek en de visualisatie. Ik kan nu de data in de grafiek aanpassen met de radiobuttons. Daarbij laat de visualisatie nu ook wat extra informatie zien per berry.  
+<img src="https://github.com/MaylinnK/Frontend-Data/blob/main/afbeeldingen/design2.PNG?raw=true" width="700px">  
+-Helaas is het niet gelukt de code om te zetten in functies, of dit moet zal ik morgen zien. Ook heb ik een probleem waar de data niet geupdate wordt, maar toegevoegd. Er hoort maar 1 radar in de chart te staan, maar er staan er nu twee omdat ik er twee had aangeklikt. Dit is waarschijnlijk op te lossen met enter()/update()/exit(), dit heb ik ook opgezocht, maar ik snap dit niet goed genoeg om het toe te passen. Hier zal ik morgen hulp om vragen.  
+-Verder moet ik ook nog de achtergronden van de radiobuttons als svg's inladen, zodat ik de achtergrondkleuren aan kan passen als de radiobutton geselecteerd is. Ik heb dit al geprobeerd, maar dit is niet gelukt en Google komt met een milioen verschillende manieren met verschillende uitkomsten, dus dit zal ik morgen ook even navragen.
