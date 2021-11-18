@@ -95,7 +95,7 @@ const berry = 1; // document.querySelector('radio').value;
 ~~~
 
 De berekening geeft nu 5 coordinaten in een array. Ik heb nu wel een klein doemgevoel, omdat deze berekening is bedoelt voor een radar chart met 6 hoeken. De berekening neemt wel de `total` (axis labels) en `maxValue` mee, dus ik denk wel dat het moet werken.   
-Dit was zo'n beetje alle feedback op mijn code, aangezien ik de chart nog niet aan de praat eb gekregen en alles nog in functies moet zetten. Wel heb ik wat voorbeelden gezien van Jordy over hoe ik mijn wiki layout kan maken.  
+Dit was zo'n beetje alle feedback op mijn code, aangezien ik de chart nog niet aan de praat heb gekregen en alles nog in functies moet zetten. Wel heb ik wat voorbeelden gezien van Jordy over hoe ik mijn wiki layout kan maken.  
 Hij raadde mij en Txai aan om op de wiki door de code te lopen en stap voor stap uit te leggen wat er gebeurt, vooral de punten die we moeilijk uit kunnen leggen.
 
 # Dag 8 (17 november)
