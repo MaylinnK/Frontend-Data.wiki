@@ -3,7 +3,7 @@
 ## :grapes: Frontend Data
 * [Concept](https://github.com/MaylinnK/Frontend-Data/wiki/Concept)
 * [Problemen](https://github.com/MaylinnK/Frontend-Data/wiki/Problemen)
-* [Still to do](https://github.com/MaylinnK/Frontend-Data/wiki/Still-to-do)
+* [Nog te doen](https://github.com/MaylinnK/Frontend-Data/wiki/Still-to-do)
 
 ## :grapes: Tutorials
 * [SVG experimenten](https://github.com/MaylinnK/Frontend-Data/wiki/SVG-experimenten)
