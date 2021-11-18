@@ -2,6 +2,7 @@
 
 ## :grapes: Frontend Data
 * [Concept](https://github.com/MaylinnK/Frontend-Data/wiki/Concept)
+* [Code](https://github.com/MaylinnK/Frontend-Data/wiki/Code)
 * [Problemen](https://github.com/MaylinnK/Frontend-Data/wiki/Problemen)
 * [Nog te doen](https://github.com/MaylinnK/Frontend-Data/wiki/Nog-te-doen)
 
