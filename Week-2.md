@@ -106,3 +106,8 @@ Thuis heb ik verder gewerkt aan de grafiek en de visualisatie. Ik kan nu de data
 <img src="https://github.com/MaylinnK/Frontend-Data/blob/main/afbeeldingen/design2.PNG?raw=true" width="700px">  
 -Helaas is het niet gelukt de code om te zetten in functies, of dit moet zal ik morgen zien. Ook heb ik een probleem waar de data niet geupdate wordt, maar toegevoegd. Er hoort maar 1 radar in de chart te staan, maar er staan er nu twee omdat ik er twee had aangeklikt. Dit is waarschijnlijk op te lossen met enter()/update()/exit(), dit heb ik ook opgezocht, maar ik snap dit niet goed genoeg om het toe te passen. Hier zal ik morgen hulp om vragen.  
 -Verder moet ik ook nog de achtergronden van de radiobuttons als svg's inladen, zodat ik de achtergrondkleuren aan kan passen als de radiobutton geselecteerd is. Ik heb dit al geprobeerd, maar dit is niet gelukt en Google komt met een milioen verschillende manieren met verschillende uitkomsten, dus dit zal ik morgen ook even navragen.
+
+# Dag 9 (18 november)
+Vandaag heb ik om hulp gevraagd met de twee bovenstaande problemen. De code hoeft niet tot zover als ik had gedacht in functies gezet te worden, als het maar duidelijk en overzichtelijk is wat er gebeurd. Het probleem met de overlappende data in de grafiek is ook opgelost met hulp van Vincent. Verder heb ik ook nog gevraagd over de SVG's van de knoppen, maar hier lijkt geen makkelijke oplossing voor te zijn.  
+I.v.m. tijd kan ik de visualisatie helaas niet verder uitbreiden, ik had hier wel veel plannen voor, maar dit zal ik na de beoordeling moeten doen voor mijn portfolio.  
+Ik heb vandaag ook de code nog schoongemaakt door alle console.logs, oude code en onrelevante code weg te halen, en uiteraard de documentatie uitgewerkt.
