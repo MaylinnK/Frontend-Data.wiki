@@ -1,4 +1,4 @@
 Toen we begonnen met D3, begonnen we met een tutorial over bar charts. Dit was nogal verwarrend omdat er zoveel nieuwe dingen te leren zijn, maar na wat testen begrijp ik het toch best goed. Goed genoeg om mijn eigen data in de chart te verwerken. Het was even klooien met de scales tot deze goed werkten, maar toen dit werkte kreeg ik meteen de rest van de data goed te zien.  
-<img src= "https://github.com/MaylinnK/Frontend-Data/blob/main/afbeeldingen/d3%20tut.PNG?raw=true" width="500px">
-<img src= "https://github.com/MaylinnK/Frontend-Data/blob/main/afbeeldingen/d3tut.PNG?raw=true" width="500px">  
-Hierboven kun je het resultaat zien, ik heb ook de filterfunctie aan de praat gekregen. Hij filtert op alle berries die groter zijn dan 80
+<img src= "https://github.com/MaylinnK/Frontend-Data/blob/main/afbeeldingen/d3%20tut.PNG?raw=true" width="400px">
+<img src= "https://github.com/MaylinnK/Frontend-Data/blob/main/afbeeldingen/d3tut.PNG?raw=true" width="400px">  
+Hierboven kun je het resultaat zien, ik heb ook de filterfunctie aan de praat gekregen. Hij filtert op alle berries die een size groter dan 80 hebben.
