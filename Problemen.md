@@ -1,0 +1,11 @@
+Tijdens het maken van de radar chart ben ik tegen een aantal problemen aangelopen: 
+- Het vinden van een up-to-date radar chart. Veel charts zijn gemaakt met D3 V3, wat niet werkt in V7 waar wij mee werken. Hier liep ik al snel tegen aan bij de eerste chart die ik tegenkwam. Ik heb een hele dag lang de oude functies vervangen met nieuwe functies, maar liep uiteindelijk toch goed vast. Ik heb hierbij Robert om hulp gevraagd en hij zei uiteindelijk dat ik beter een nieuwe chart kan zoeken die met een latere versie is gemaakt. 
+Dit is gelukt, ik heb een V4 chart gevonden die ik veel gemakkelijker om kon zetten naar een V7 chart.
+
+- Een ander probleem dat ik had was toen de functie die de data omzet naar coordinaten op de chart helemaal niet werd uitgevoerd. Ik kon dit thuis alleen niet oplossen, dus heb ik het de volgende dag gevraagd aan een medestudent, Jordy. Hij merkte op dat de data die ik meegaf meerdere objecten waren en niet een array zoals de originele chart meegeeft. Met deze informatie kon ik het probleem oplossen en verdergaan.
+
+- Met het maken van de radiobuttons heb ik een svg als background-image gebruikt. Ik wilde dit doen als svg in de HTML zodat ik de kleur aan kan passen in de CSS, maar ik kon niet vinden hoe ik dit kon doen via JavaScript. Ik heb dit aan Vincent gevraagd, maar er lijkt geen makkelijke oplossing voor te zijn.
+
+- De data in mijn chart werd wel geupdate, maar alle verschillende aangeklikte berries overlapte elkaar. Ik dacht dat dit makkelijk op te lossen zou zijn met enter()/update()/exit(), maar dit bleek nog best moeilijk te zijn. Vincent heeft uiteindelijk aan het begin van de `loadData()` functie `d3.selectAll(".poly").remove();` gezet. Deze regel zorgt ervoor dat de data wordt verwijderd op het moment dat de functie wordt aangeroepen, en dan pas laadt hij de nieuwe data. D3 hoort dit zelf te doen, maar i.v.m. de huidige layout van de code en het feit dat het nogal laat was om alles om te gooien, is het zo opgelost.
+
+Wat ik heb geleerd hiervan, naast programmeren, is dat ik sneller om hulp moet vragen als ik ergens op vastloop. Er waren ook veel momenten dat ik vastliep en het toch zelf op wist te lossen, maar dit kostte mij wel enorm veel tijd. Daardoor heb ik nu geen tijd meer om dingen zoals animaties of extra functies voor de andere data uit te werken.
