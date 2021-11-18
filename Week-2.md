@@ -99,7 +99,7 @@ Dit was zo'n beetje alle feedback op mijn code, aangezien ik de chart nog niet a
 Hij raadde mij en Txai aan om op de wiki door de code te lopen en stap voor stap uit te leggen wat er gebeurt, vooral de punten die we moeilijk uit kunnen leggen.
 
 # Dag 8 (17 november)
-Ik heb vandaag de data in de chart kunnen verwerken. De data is nog niet dynamisch, maar dit is een kwestie van de link leggen tussen de radiobuttons en de code voor de grafiek. Verder ben ik begonnen aan de code omzetten in functies.. ik weet echter niet meer zeker of dit nog wel moet of niet, want dit is wel enorm veel werk en een goede manier om alles weer stuk te maken. 
+Ik heb vandaag de data in de chart kunnen verwerken. De data is nog niet in de browser aan te passen, maar dit is een kwestie van de link leggen tussen de radiobuttons en de code voor de grafiek. Verder ben ik begonnen aan de code omzetten in functies.. ik weet echter niet meer zeker of dit nog wel moet of niet, want dit is wel enorm veel werk en een goede manier om alles weer stuk te maken. 
 
 **Update:**
 Thuis heb ik verder gewerkt aan de grafiek en de visualisatie. Ik kan nu de data in de grafiek aanpassen met de radiobuttons. Daarbij laat de visualisatie nu ook wat extra informatie zien per berry.  
